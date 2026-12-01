@@ -18,6 +18,8 @@ When you install this app, you will be prompted for ServiceNow credentials. You 
 
 ![ServiceNow Configuration](images/snow.png)
 
+A new developer instance's `admin` account won't work here. Recent ServiceNow releases block Basic Authentication API calls from users who can log in to the UI, even when the password is correct. Create a separate user in your instance, check **Web service access only** on its user record, and give it the `itil` role so it can create incidents. Then enter that user's credentials when you install the app.
+
 > **TIP**: If you'd rather not create an account, just fill in fake values when installing. You won't be able to test the ServiceNow API integration nor invoke the servicenow function if you use fake values.
 
 ## Usage
