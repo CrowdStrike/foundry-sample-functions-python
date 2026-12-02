@@ -13,6 +13,10 @@ This app is one of several App Templates included in Foundry that you can use to
 
 The Functions with Python sample Foundry app shows how to use Python functions with FalconPy, workflows, API integrations, collections, and UI extensions. 
 
+The hello extension appears in an endpoint detection's side panel and calls a Python function:
+
+[![The hello extension in a detection's side panel, which greets the signed-in user and sends a name to a Python function](app_docs/images/hello-extension.png)](app_docs/images/hello-extension.png)
+
 ## Prerequisites
 
 * The Foundry CLI (instructions below).
