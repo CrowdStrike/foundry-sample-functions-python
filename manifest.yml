@@ -236,3 +236,4 @@ docs:
   entrypoint: README.md
   links:
     - images/snow.png
+    - images/hello-extension.png

@@ -28,4 +28,6 @@ After installing the app, go to **Fusion SOAR** > **Workflows** to see the test 
 
 To see the UI extension, go to **Endpoint security** > **Endpoint detections** and click on a detection. Look for the **hello** panel on the right. Click to expand, enter a name, and click the **Say Hello** button.
 
+![The hello extension in a detection's side panel, which greets the signed-in user and sends a name to a Python function](images/hello-extension.png)
+
 The source code for this app can be found on GitHub: <https://github.com/CrowdStrike/foundry-sample-functions-python>. 
