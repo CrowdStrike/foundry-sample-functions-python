@@ -12,6 +12,13 @@ This sample is designed to show how to use Python Functions in Falcon Foundry. I
 2. Test workflows to invoke each function.
 3. A UI extension on **Endpoint security** > **Endpoint detections** that can be used to call the `hello` function.
 
+## Prerequisites
+
+- **Falcon Foundry, Falcon Insight XDR, Falcon Next-Gen SIEM, or Charlotte Agentic SOAR.** Any one of these [lets you install Foundry apps](https://docs.crowdstrike.com/access?ft:originId=y3b1305d). The base [execution entitlement tier](https://docs.crowdstrike.com/access?ft:originId=oe5fed33) includes 10,000 action executions a month.
+- **Scopes.** The app asks for **Hosts: read** (`devices:read`), which the host-details function uses to look up a host by its ID.
+- **Roles.** Installing needs App User, App Developer, or Falcon Administrator. The app defines no roles of its own, so anyone in your CID can run its workflows and use the hello extension once it's installed.
+- **ServiceNow (optional).** The install asks for a ServiceNow instance name, username, and password for the ServiceNow API integration. Fake values let the install finish, but the servicenow function won't work with them. See ServiceNow API Configuration below.
+
 ## ServiceNow API Configuration
 
 When you install this app, you will be prompted for ServiceNow credentials. You can create a developer account at <https://developer.servicenow.com>. Your configuration should look similar to the following. 
