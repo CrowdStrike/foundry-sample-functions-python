@@ -31,6 +31,8 @@ test.describe('Functions with Python - E2E Tests', () => {
     await workflowsPage.executeAndVerifyWorkflow('Test host-details function', {
       inputs: { 'Host ID': hostId },
     });
+    // The function calls the Hosts API, so a denied call fails the execution
+    await workflowsPage.verifyWorkflowExecutionCompleted();
   });
 
   test('should render Test servicenow function workflow (without execution)', async ({ workflowsPage }) => {
